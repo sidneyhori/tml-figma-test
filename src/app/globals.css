@@ -3,24 +3,54 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --nav-bg: #121212;
+  --carousel-bg: #5e5b57;
+  --gold: #f7d892;
+  --gold-dark: #d9583e;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-nav-bg: var(--nav-bg);
+  --color-carousel-bg: var(--carousel-bg);
+  --color-gold: var(--gold);
+  --color-gold-dark: var(--gold-dark);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* Acumin font - using system fonts as fallback */
+@font-face {
+  font-family: 'Acumin Variable';
+  src: local('Acumin Variable Concept'), local('AcuminVariableConcept');
+  font-weight: 100 900;
+  font-stretch: 50% 200%;
+  font-style: normal;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Acumin Variable', 'Helvetica Neue', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Extra condensed font style */
+.font-extra-condensed {
+  font-stretch: extra-condensed;
+}
+
+.font-extra-condensed-light {
+  font-stretch: extra-condensed;
+  font-weight: 300;
+}
+
+.font-extra-condensed-medium {
+  font-stretch: extra-condensed;
+  font-weight: 500;
+}
+
+.font-extra-condensed-bold {
+  font-stretch: extra-condensed;
+  font-weight: 700;
 }
